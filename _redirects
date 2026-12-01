@@ -1,0 +1,7 @@
+# Old Wix addresses -> new pages (keeps Google links working)
+/privacy-policy   /privacy   301
+/blank-2          /          301
+/blank-3          /          301
+/services         /#services 301
+/our-ethos        /#ethos    301
+/get-in-touch     /#contact  301
