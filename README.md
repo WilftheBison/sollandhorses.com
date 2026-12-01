@@ -27,12 +27,18 @@ _headers        caching + security headers for Cloudflare
 3. Build settings: Framework preset **None**, build command **blank**, output directory **/** → **Save and Deploy**.
 4. You'll get a test address like `sollandhorses.pages.dev` — check it looks right.
 
-### 3. Move the domain
-1. In Cloudflare: **Add a site** → `sollandhorses.com` → Free plan. Cloudflare gives you two nameservers.
-2. **If the domain was bought through Wix:** Wix → Domains → *Transfer away from Wix* → unlock and get the authorisation code, then transfer it to Cloudflare Registrar (Cloudflare → Domain Registration → Transfer). Cloudflare charges cost price (roughly £8–10/yr for a .com).
-   **If it's registered elsewhere (123-reg, GoDaddy etc.):** just change the nameservers there to Cloudflare's two.
-3. Back in your Pages project → **Custom domains** → add `www.sollandhorses.com` and `sollandhorses.com`.
-4. Once the site loads on your own domain (can take a few hours), **cancel the Wix premium plan**.
+### 3. Move the domain (it's registered with Wix, expires 15 Jan 2027)
+Wix won't let you change nameservers, and Cloudflare Registrar only accepts domains already on Cloudflare
+nameservers — so it can't go straight from Wix to Cloudflare. Go via an ordinary registrar instead.
+
+1. Wix → Domains → sollandhorses.com → **Transfer away from Wix** → Wix emails an authorisation (EPP) code.
+2. At **Porkbun** or **Namecheap**: *Transfer* → enter `sollandhorses.com` and the code → pay (~£8–11, includes a year's renewal). Approve the confirmation email. Takes up to ~5 days.
+3. In Cloudflare: **Add a site** → `sollandhorses.com` → Free plan. Cloudflare gives you two nameservers.
+4. At the new registrar, replace the nameservers with Cloudflare's two.
+5. In your Pages project → **Custom domains** → add `sollandhorses.com` and `www.sollandhorses.com`.
+6. Once the site loads on your own domain, **cancel the Wix premium plan**.
+
+Start before mid-December so Wix doesn't auto-renew first.
 
 ## Making changes later
 Edit the file on GitHub (pencil icon) → Commit. Cloudflare republishes automatically in about 30 seconds.
