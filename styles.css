@@ -162,3 +162,16 @@ footer a:hover{text-decoration:underline}
   .hero .loc{display:none}
   .btn.ghost{margin:12px 0 0}
 }
+
+/* Hero kicker (keyword line inside the H1) */
+.hero h1 .kicker{display:block;font-family:var(--sans);font-size:clamp(.78rem,1.2vw,.9rem);font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.2rem;opacity:.9}
+
+/* FAQ */
+.faq{padding-top:0}
+.faq-list{max-width:820px;margin-top:28px;border-top:1px solid #d7d2bd}
+.faq details{border-bottom:1px solid #d7d2bd;padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:1.25rem;color:var(--olive);padding:18px 40px 18px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:var(--sans);font-size:1.5rem;font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{color:var(--muted);margin:0 0 20px;max-width:68ch}
