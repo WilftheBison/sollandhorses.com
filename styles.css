@@ -184,3 +184,19 @@ footer a:hover{text-decoration:underline}
 .btn.dark{background:var(--olive);color:var(--cream)}
 .btn.dark:hover{background:var(--olive-deep)}
 @media (max-width:1100px){.nav ul{gap:20px}.nav a.link{font-size:.88rem}}
+
+/* Price card */
+.price-card{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,56px);align-items:center;background:var(--olive);color:var(--cream);border-radius:var(--radius);padding:clamp(28px,4vw,48px);margin-bottom:40px}
+.price-card .price{display:flex;flex-direction:column;align-items:center;padding-right:clamp(24px,4vw,56px);border-right:1px solid rgba(243,241,196,.25)}
+.price-card .amount{font-family:var(--serif);font-size:clamp(3.2rem,7vw,5rem);line-height:1}
+.price-card .per{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-top:6px}
+.price-card h3{color:var(--cream);margin-bottom:.3em}
+.price-card p{opacity:.9;margin-bottom:.8em;max-width:60ch}
+.price-card .avail{display:flex;align-items:center;gap:10px;font-weight:600;opacity:1}
+.price-card .dot{width:10px;height:10px;border-radius:50%;background:#9fd18b;box-shadow:0 0 0 4px rgba(159,209,139,.25)}
+.service .body h4{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--olive);margin:1.4em 0 .4em}
+.included{margin:0 0 24px;padding-left:1.2em}
+.included li{margin-bottom:6px}
+.included ul{margin:4px 0 0;padding-left:1.2em;color:var(--muted);font-size:.95rem}
+@media (min-width:901px){.service{grid-template-columns:4fr 8fr}}
+@media (max-width:900px){.price-card{grid-template-columns:1fr}.price-card .price{border-right:0;padding-right:0;border-bottom:1px solid rgba(243,241,196,.25);padding-bottom:20px;flex-direction:row;gap:12px;align-items:baseline}}
